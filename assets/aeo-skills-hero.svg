@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="800" viewBox="0 0 1600 800" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <rect width="1600" height="800" fill="#0e1033"/>
+  <circle cx="1420" cy="120" r="260" fill="#3a2fe8" opacity="0.18"/>
+  <circle cx="160" cy="760" r="220" fill="#3a2fe8" opacity="0.12"/>
+  <!-- logo -->
+  <g transform="translate(80,70)">
+    <path d="M58.91 35 A23 23 0 1 1 38 14.09" transform="translate(-14,-14) scale(0.9)" fill="none" stroke="#8f88ff" stroke-width="11" stroke-linecap="round"/>
+    <circle cx="44" cy="0" r="7" fill="#ffc93c"/>
+    <text x="78" y="36" font-size="30" font-weight="700" fill="#ffffff">aroview</text>
+    <text x="210" y="36" font-size="30" font-weight="400" fill="#a9abc4">/ aeo-skills</text>
+  </g>
+  <!-- headline -->
+  <text x="80" y="250" font-size="68" font-weight="800" fill="#ffffff">Get your SaaS on</text>
+  <text x="80" y="330" font-size="68" font-weight="800" fill="#ffffff">ChatGPT's <tspan fill="#ffc93c">shortlist.</tspan></text>
+  <text x="80" y="395" font-size="26" fill="#b8bad0">14 open-source AEO skills for Claude Code, Cursor &amp; AI agents.</text>
+  <text x="80" y="432" font-size="26" fill="#b8bad0">They end in a shipped page or a merged PR, not a screenshot.</text>
+  <!-- terminal -->
+  <g transform="translate(80,490)">
+    <rect width="660" height="220" rx="16" fill="#161a4a" stroke="#2c3170"/>
+    <circle cx="28" cy="28" r="7" fill="#ff5f57"/><circle cx="52" cy="28" r="7" fill="#febc2e"/><circle cx="76" cy="28" r="7" fill="#28c840"/>
+    <g font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace" font-size="21">
+      <text x="28" y="84" fill="#a9abc4">$ <tspan fill="#ffffff">npx skills add sunlitugc/aeo-skills</tspan></text>
+      <text x="28" y="122" fill="#3ee08f">✓ 14 skills installed</text>
+      <text x="28" y="160" fill="#a9abc4">&gt; <tspan fill="#ffffff">run ai-shortlist-check on acme.com</tspan></text>
+      <text x="28" y="198" fill="#ffc93c">Named in 1 of 8 ChatGPT answers</text>
+    </g>
+  </g>
+  <!-- chat card -->
+  <g transform="translate(860,170)">
+    <rect width="660" height="540" rx="20" fill="#ffffff"/>
+    <text x="36" y="58" font-size="18" font-weight="600" fill="#6b6f99">A BUYER ASKS AI</text>
+    <rect x="36" y="78" width="588" height="64" rx="32" fill="#f6f5ff"/>
+    <text x="64" y="118" font-size="23" fill="#0e1033">best client reporting tool for marketing agencies?</text>
+    <text x="36" y="196" font-size="18" font-weight="600" fill="#6b6f99">WHAT CHATGPT &amp; PERPLEXITY NAMED</text>
+    <g font-size="25" fill="#0e1033">
+      <circle cx="52" cy="236" r="8" fill="#3a2fe8"/><text x="74" y="245" font-weight="600">Whatagraph</text>
+      <circle cx="52" cy="286" r="8" fill="#3a2fe8"/><text x="74" y="295" font-weight="600">DashThis</text>
+      <circle cx="52" cy="336" r="8" fill="#3a2fe8"/><text x="74" y="345" font-weight="600">AgencyAnalytics</text>
+    </g>
+    <rect x="36" y="388" width="588" height="116" rx="14" fill="#fff6dc" stroke="#ffc93c"/>
+    <text x="60" y="430" font-size="22" font-weight="700" fill="#0e1033">The #1 result on Google for this question:</text>
+    <text x="60" y="470" font-size="22" fill="#0e1033">not named by ChatGPT or Perplexity.</text>
+    <text x="36" y="528" font-size="15" fill="#6b6f99">Measured 10 Dec 2026 · ChatGPT (web search) + Perplexity · one run each</text>
+  </g>
+</svg>

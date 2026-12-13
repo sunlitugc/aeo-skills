@@ -1,0 +1,11 @@
+{
+  "name": "aeo-skills",
+  "version": "1.0.0",
+  "description": "14 open-source AEO skills (SKILL.md) for Claude Code, Cursor, Codex and AI agents: check if ChatGPT and Perplexity put your SaaS on the shortlist, find the Google vs AI gap, and ship the fixes (price pages, best-for lines, vs pages, entity, crawler access, schema).",
+  "author": { "name": "Aroview", "url": "https://aroview.com" },
+  "homepage": "https://aroview.com",
+  "repository": "https://github.com/sunlitugc/aeo-skills",
+  "license": "MIT",
+  "keywords": ["aeo", "geo", "answer-engine-optimization", "ai-search", "chatgpt", "perplexity", "llm-seo", "b2b-saas", "skills", "claude-code", "cursor"],
+  "skills": ["./shortlist", "./fixes", "./tracking"]
+}
