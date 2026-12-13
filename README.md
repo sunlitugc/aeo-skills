@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://github.com/sunlitugc/aeo-skills/stargazers"><img src="https://img.shields.io/github/stars/sunlitugc/aeo-skills?style=flat-square&logo=github&color=ffc93c" alt="GitHub Stars" /></a>
   <a href="https://agentskills.io"><img src="https://img.shields.io/badge/spec-SKILL.md%20(Agent%20Skills)-3a2fe8?style=flat-square" alt="Agent Skills Specification" /></a>
-  <a href="https://calendly.com/jeremynoronha/aroview"><img src="https://img.shields.io/badge/free-AI%20check-0e1033?style=flat-square" alt="Free AI check" /></a>
+  <a href="https://aroview.com/rank-check"><img src="https://img.shields.io/badge/free-ChatGPT%20rank%20check-0e1033?style=flat-square" alt="Free ChatGPT rank check" /></a>
   <a href="#license"><img src="https://img.shields.io/badge/license-MIT-zinc?style=flat-square" alt="MIT License" /></a>
 </p>
 
@@ -103,11 +103,11 @@ Each skill is a folder with one `SKILL.md` that follows the [Agent Skills specif
 
 ## Built by Aroview
 
-MIT-licensed and maintained by [Aroview](https://aroview.com), an AEO agency in Stockholm that gets B2B SaaS named when buyers ask ChatGPT, Perplexity, Gemini and Claude which tool to use. Run by [Jeremy Noronha](https://x.com/JeremyNoronha), 10+ years in SEO.
+MIT-licensed and maintained by [Aroview](https://aroview.com), an agency in Stockholm that gets software companies to #1 on ChatGPT. Run by [Jeremy Noronha](https://x.com/JeremyNoronha), 10+ years in SEO.
 
 | | What it is |
 | --- | --- |
-| [Free AI check](https://calendly.com/jeremynoronha/aroview) | We ask ChatGPT and Perplexity 8 questions your buyers ask. One page: who gets named instead of you, which pages the AI cited, 3 fixes. Free. |
+| [Free ChatGPT rank check](https://aroview.com/rank-check) | Find out where you rank on ChatGPT for the questions that matter to you. Free. |
 | [Aroview](https://aroview.com) | Done-for-you AEO: repeat measurement across ChatGPT, Perplexity, Gemini and Claude, getting you onto the pages AI cites, and the fixes shipped. We only call it a win when it beats normal run-to-run noise. |
 
 ## FAQ

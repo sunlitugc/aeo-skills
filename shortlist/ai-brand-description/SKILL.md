@@ -23,4 +23,4 @@ AI can't recommend what it can't classify. If ChatGPT thinks you're "a marketing
 `aeo/brand-description.md`: a table of fact | your site | ChatGPT | Perplexity | source of the wrong version. Then run `entity-statement`.
 
 ---
-**Want it done for you?** [Aroview](https://aroview.com) gets B2B SaaS named in ChatGPT, Perplexity, Gemini and Claude. Start with a [free AI check](https://calendly.com/jeremynoronha/aroview): 8 buyer questions, who gets named instead of you, 3 fixes.
+**Want it done for you?** [Aroview](https://aroview.com) gets software companies to #1 on ChatGPT. Start with a [free ChatGPT rank check](https://aroview.com/rank-check).
